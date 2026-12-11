@@ -124,6 +124,7 @@ export const CARS: Car[] = [
   { name: "Audi e-tron Vision Gran Turismo" },
   { name: "Autobianchi A112 Abarth '85" },
   { name: "BAC Mono '16" },
+  { name: "BMW 2002 Turbo '74" },
   { name: "BMW 3.0 CSL '71" },
   { name: "BMW 3.0 CSL '73" },
   { name: "BMW M Hybrid V8 '25" },
@@ -137,6 +138,7 @@ export const CARS: Car[] = [
   { name: "BMW M4 Coupé '14" },
   { name: "BMW M4 Gr.4" },
   { name: "BMW M4 Safety Car" },
+  { name: "BMW M5 '05" },
   { name: "BMW M6 GT3 Endurance Model '16" },
   { name: "BMW M6 GT3 Sprint Model '16" },
   { name: "BMW McLaren F1 GTR Race Car '97" },
@@ -277,6 +279,8 @@ export const CARS: Car[] = [
   { name: "Gran Turismo Red Bull X2014 Standard" },
   { name: "Gran Turismo Red Bull X2019 Competition" },
   { name: "Greening Auto Company Maverick" },
+  { name: "HRC NSX Gr. 4" },
+  { name: "HRC Prelude Gr.3" },
   { name: "HYUNDAI N 2025 Vision Gran Turismo" },
   { name: "HYUNDAI N 2025 Vision Gran Turismo (Gr.1)" },
   { name: "Honda Beat '91" },
@@ -620,12 +624,14 @@ export const CARS: Car[] = [
   { name: "Toyota GR Supra Race Car '19" },
   { name: "Toyota GR Supra Racing Concept '18" },
   { name: "Toyota GR Yaris 1st Edition RZ \"High performance\" '20" },
+  { name: "Toyota GR86 Drift Car '24" },
   { name: "Toyota GR86 RZ '21" },
   { name: "Toyota GT-One (TS020) '99" },
   { name: "Toyota Hiace Van DX '16" },
   { name: "Toyota Land Cruiser FJ40V '74" },
   { name: "Toyota MR2 GT-S '97" },
   { name: "Toyota Prius G '09" },
+  { name: "Toyota Prius Z Plug-in Hybrid '23" },
   { name: "Toyota Mark II Tourer V '97" },
   { name: "Toyota RAV4 Adventure '20" },
   { name: "Toyota Sports 800 '65" },
@@ -657,7 +663,8 @@ export const CARS: Car[] = [
   { name: "Škoda Vision Gran Turismo" },
   { name: "Xiaomi SU7 Ultra '25" },
   { name: "Xiaomi VGT" },
-  { name: "YangWang U9 '24" }
+  { name: "YangWang U9 '24" },
+  { name: "YangWang U9 Xtreme '26" }
 ];
 
 // --- COMPLETE TRACK LIST WITH PROFILES ---
@@ -971,9 +978,13 @@ export const TRACKS: Track[] = [
     availableTimes: TIMES_EXTENDED_24H, availableWeather: WEATHER_DRY
   },
   { 
-    id: 'sugo', name: 'SUGO International Racing Course', location: 'UAE', variations: ['Full Course'],
+    id: 'sugo', name: 'SUGO International Racing Course', location: 'Japan', variations: ['Full Course'],
     availableTimes: TIMES_LIMITED_DAY, availableWeather: WEATHER_ALL
-  }
+  },
+  { 
+    id: 'autumnring', name: 'Autumn Ring', location: 'Japan', variations: ['Full Course', 'Reverse Course', 'East', 'East Reverse', 'West', 'West Reverse', 'Mini', 'Mini Reverse', 'GP', 'GP Reverse', ],
+    availableTimes: TIMES_LIMITED_DAY, availableWeather: WEATHER_ALL
+  },
 ];
 
 export const GT7_LINKS = {
