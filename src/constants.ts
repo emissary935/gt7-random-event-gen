@@ -982,7 +982,23 @@ export const TRACKS: Track[] = [
     availableTimes: TIMES_LIMITED_DAY, availableWeather: WEATHER_ALL
   },
   { 
-    id: 'autumnring', name: 'Autumn Ring', location: 'Japan', variations: ['Full Course', 'Reverse Course', 'East', 'East Reverse', 'West', 'West Reverse', 'Mini', 'Mini Reverse', 'GP', 'GP Reverse', ],
+    id: 'autumnring', name: 'Autumn Ring', location: 'Japan', variations: ['Forward', 'Reverse'],
+    availableTimes: TIMES_LIMITED_DAY, availableWeather: WEATHER_ALL
+  },
+  { 
+    id: 'autumnringsportmode', name: 'Autumn Ring - GP', location: 'Japan', variations: ['Forward', 'Reverse'],
+    availableTimes: TIMES_LIMITED_DAY, availableWeather: WEATHER_ALL
+  },
+  { 
+    id: 'autumnringwest', name: 'Autumn Ring - West', location: 'Japan', variations: ['Forward', 'Reverse'],
+    availableTimes: TIMES_LIMITED_DAY, availableWeather: WEATHER_ALL
+  },
+  { 
+    id: 'autumnringeast', name: 'Autumn Ring - East', location: 'Japan', variations: ['Forward', 'Reverse'],
+    availableTimes: TIMES_LIMITED_DAY, availableWeather: WEATHER_ALL
+  },
+  { 
+    id: 'autumnringmini', name: 'Autumn Ring - Mini', location: 'Japan', variations: ['Forward', 'Reverse'],
     availableTimes: TIMES_LIMITED_DAY, availableWeather: WEATHER_ALL
   },
 ];
